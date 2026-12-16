@@ -77,14 +77,6 @@ pip install -r requirements.txt
 python train_ensemble.py
 ```
 
-## Output
-
-Results are saved to `ensemble_results/` directory:
-- Performance metrics (Excel format)
-- Confusion matrices
-- ROC curves
-- Model weights configuration
-
 ## Dependencies
 
 See [requirements.txt](requirements.txt) for complete list of packages and versions.
@@ -112,15 +104,6 @@ ensemble.load_test_data(X_test, y_test)
 predictions = ensemble.predict(X_test)
 ```
 
-## Performance Metrics
-
-The ensemble evaluates using:
-- **Accuracy**: Overall prediction correctness
-- **Precision**: Positive prediction accuracy (weighted average)
-- **Recall**: True positive rate/Sensitivity (weighted average)
-- **F1-Score**: Harmonic mean of Precision and Recall (weighted average)
-- **ROC-AUC**: Area under the ROC curve for discriminative ability
-- **Per-class metrics**: Detailed metrics for each class
 
 ## References
 ```
@@ -135,7 +118,7 @@ The ensemble evaluates using:
 ```
 @inproceedings{ha2026raids,
   title     = {An Optimized Soft Voting Ensemble Approach for Heart Disease Prediction},
-  author    = {Ha, Manh-Hung and Tran, Tiep Quang and Nguyen, Son Minh and Le, Quan Minh},
+  author    = {Ha, Manh-Hung and Tran, Tiep Quang and Nguyen, Son Minh and Le, Quan Minh and Nguyen, Gia Thanh},
   booktitle = {Responsible Artificial Intelligence and Data Science (EAI RAIDS 2026)},
   series    = {Springer LNICST, Vol. 728},
   year      = {2026},
