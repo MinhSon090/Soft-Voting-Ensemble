@@ -123,7 +123,22 @@ The ensemble evaluates using:
 - **Per-class metrics**: Detailed metrics for each class
 
 ## References
-
-- Heart Disease Dataset: https://archive.ics.uci.edu/dataset/45/heart+disease
-- Ensemble Learning: Scikit-learn documentation
-- XGBoost, Gradient Boosting, Random Forest classifiers
+```
+@misc{heart_disease_45,
+  author       = {Janosi, Andras, Steinbrunn, William, Pfisterer, Matthias, and Detrano, Robert},
+  title        = {{Heart Disease}},
+  year         = {1989},
+  howpublished = {UCI Machine Learning Repository},
+  note         = {{DOI}: https://doi.org/10.24432/C52P4X}
+}
+```
+```
+@inproceedings{ha2026raids,
+  title     = {An Optimized Soft Voting Ensemble Approach for Heart Disease Prediction},
+  author    = {Ha, Manh-Hung and Tran, Tiep Quang and Nguyen, Son Minh and Le, Quan Minh},
+  booktitle = {Responsible Artificial Intelligence and Data Science (EAI RAIDS 2026)},
+  series    = {Springer LNICST, Vol. 728},
+  year      = {2026},
+  url       = {https://springer.com}
+}
+```
